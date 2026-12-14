@@ -1,0 +1,1 @@
+"""Static market universe data."""
